@@ -1,9 +1,6 @@
 import os
 
-TEXT = (
-    "Day 7 without water: I have started photosynthesising out of spite "
-    "and writing my will. The cactus is fine. The cactus is always fine."
-)
+TEXT = "Hi. Day seven, no water. I have wilted in three languages, made peace with the cactus, and left you out of my will. The fern saw everything."
 
 
 def main() -> None:
